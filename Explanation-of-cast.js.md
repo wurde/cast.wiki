@@ -37,13 +37,19 @@ Line 25:   process.exit(1)
 Line 26: }
 ```
 
-It then does two checks; the first looks to see if you passed it a command argument and the second checks that the script file exists. It then requires the script and runs the script.
+Lines 23 to 26 checks to make sure the user gave the `cast` alias a command to run. If it's undefined then it prints usage text and exits with an error.
 
 ```javascript
 Line 32: if (!fs.existsSync(script_path)) {
 Line 33:   console.error(`Missing script: ${script_path}`)
 Line 34:   process.exit(1)
-Line 36: }
+Line 35: }
+```
+
+Lines 32 to 35 checks if file exists. the second checks that the script file exists. It then requires the script and runs the script. If the file doesn't exist then it prints an error message an exits.
+
+```javascript
+Line 41: const script = require(script_path)
 ```
 
 Here is the full contents of `bin/cast.js`:
