@@ -6,7 +6,19 @@ Line 1: #!/usr/bin/env node
 
 It starts with a [shebang](https://en.wikipedia.org/wiki/Shebang_(Unix)). When [npm link](https://docs.npmjs.com/cli/link) runs it looks at the [bin config](https://docs.npmjs.com/files/package.json#bin) defined in `package.json`. This shebang ensures `cast` is started with the Node executable.
 
+```javascript
+Line 3: 'use strict'
+```
+
+This line enables [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode). It's a way of opting-in to a restricted variant of JavaScript. It accomplishes three primary tasks:
+
+1. Eliminates some JavaScript silent errors by changing them to throw errors. 
+2. Fixes mistakes that make it difficult for JavaScript engines to perform optimizations: strict mode code can sometimes be made to run faster than identical code that's not strict mode.
+3. Prohibits some syntax likely to be defined in future versions of ECMAScript.
+
 It uses two built-in Node.js modules `fs` and `path`. It assigns the **command** constant to `process.argv[2]`, which is the third argument in the argument vector. Then it builds a path that should reference the relevant script file in the `commands/` directory. Notice that it appends the `.js` file extension to the **command** constant. It then does two checks; the first looks to see if you passed it a command argument and the second checks that the script file exists. It then requires the script and runs the script.
+
+Here is the full contents of `bin/cast.js`:
 
 ```javascript
 #!/usr/bin/env node
