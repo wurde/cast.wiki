@@ -1,4 +1,4 @@
-Sometimes speed is the game. For example instead of typing `cast gitcommit` I prefer `gc` as it's a command I use very often. Here is how you can setup your own command aliases.
+Some scripts are run often enough to require even shorter invocations. For example instead of typing `cast gitcommit` I prefer `gc` as it's a command I use very often. Here is how you can setup your own command aliases.
 
 1. Open the `~/.bash_profile` file. The tilde (`~`) is an alias to your home directory. You can `cd` to your home directory by not passing any arguments. Popular options:
 
