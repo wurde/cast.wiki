@@ -1,3 +1,4 @@
 - [Heroku CLI Style Guide](https://devcenter.heroku.com/articles/cli-style-guide)
 - [Akamai CLI Style Guide](https://developer.akamai.com/cli/docs/style-guide)
+- [Cloud Foundry Style Guide](https://github.com/cloudfoundry/cli/wiki/CF-CLI-Style-Guide)
 - [GNU Coding Standards](https://www.gnu.org/prep/standards/html_node/Command_002dLine-Interfaces.html)
