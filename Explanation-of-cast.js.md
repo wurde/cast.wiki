@@ -52,7 +52,7 @@ Lines 32 to 35 checks if a file exists. If the file doesn't exist then it prints
 Line 41: const script = require(script_path)
 ```
 
-Line 41 imports the script.
+Line 41 imports the script. The value here is whatever you assign to `module.exports` in the script.
 
 ```javascript
 Line 47: if (script) {
