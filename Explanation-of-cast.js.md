@@ -64,7 +64,7 @@ Line 52:   process.exit(1)
 Line 53: }
 ```
 
-Lines 47 to 53 checks if something was imported from the script and attempts to invoke it.
+Lines 47 to 53 checks if something was imported from the script and attempts to invoke it. If the import is undefined then it prints an error message and exits.
 
 Here is the full contents of `bin/cast.js`:
 
