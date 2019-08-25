@@ -1,1 +1,2 @@
 - [Heroku CLI Style Guide](https://devcenter.heroku.com/articles/cli-style-guide)
+- [GNU Coding Standards](https://www.gnu.org/prep/standards/html_node/Command_002dLine-Interfaces.html)
