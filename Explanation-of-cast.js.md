@@ -52,6 +52,20 @@ Lines 32 to 35 checks if file exists. the second checks that the script file exi
 Line 41: const script = require(script_path)
 ```
 
+Line 41 imports the script.
+
+```javascript
+Line 47: if (script) {
+Line 48:   console.log(`Running script: ${script_path}`)
+Line 49:   script(process.argv)
+Line 50: } else {
+Line 51:   console.error(`Script is not a function.`)
+Line 52:   process.exit(1)
+Line 53: }
+```
+
+Lines 47 to 53 checks if something was imported from the script and attempts to invoke it.
+
 Here is the full contents of `bin/cast.js`:
 
 ```javascript
