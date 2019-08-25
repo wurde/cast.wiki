@@ -10,7 +10,7 @@ It starts with a [shebang](https://en.wikipedia.org/wiki/Shebang_(Unix)). When [
 Line 3: 'use strict'
 ```
 
-This line enables [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode). It's a way of opting-in to a restricted variant of JavaScript. It accomplishes three primary tasks:
+This line enables [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode). It's a way of opting-in to a restricted variant of JavaScript. It accomplishes three tasks:
 
 1. Eliminates some JavaScript silent errors by changing them to throw errors. 
 2. Fixes mistakes that make it difficult for JavaScript engines to perform optimizations: strict mode code can sometimes be made to run faster than identical code that's not strict mode.
@@ -46,7 +46,7 @@ Line 34:   process.exit(1)
 Line 35: }
 ```
 
-Lines 32 to 35 checks if file exists. the second checks that the script file exists. It then requires the script and runs the script. If the file doesn't exist then it prints an error message an exits.
+Lines 32 to 35 checks if a file exists. If the file doesn't exist then it prints an error message and exits.
 
 ```javascript
 Line 41: const script = require(script_path)
