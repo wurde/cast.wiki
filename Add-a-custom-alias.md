@@ -10,15 +10,15 @@ code ~/.bash_profile
 atom ~/.bash_profile
 ```
 
-7. Write your **cast** alias. This will allow you to run **cast** inside any of your terminals. The alias is simply a reference to **node** passing it the full path of our [bin/cast.js](bin/cast.js) file. A helpful way of getting the full path is to right click the `cast.js` file in your code editor via the tree view and selecting **Copy Full Path** or **Copy Path**.
+2. Write your **cast** alias. This will allow you to run **cast** inside any of your terminals. The alias is simply a reference to **node** passing it the full path of our [bin/cast.js](bin/cast.js) file. A helpful way of getting the full path is to right click the `cast.js` file in your code editor via the tree view and selecting **Copy Full Path** or **Copy Path**.
 
 ```
 alias cast='node "/full/path/to/scripts/bin/cast.js"'
 ```
 
-8. Open a new terminal. Because `~/.bash_profile` is only read once when you start a terminal any changes to this file will not affect any open terminals. We'll need to open a new terminal to test new changes. Forgetting this fact can cause some confusion when adding aliases to `~/.bash_profile`.
+3. Open a new terminal. Because `~/.bash_profile` is only read once when you start a terminal any changes to this file will not affect any open terminals. We'll need to open a new terminal to test new changes. Forgetting this fact can cause some confusion when adding aliases to `~/.bash_profile`.
 
-9. Run `cast` in a new terminal. This is our new bash alias. If setup correctly in the `~/.bash_profile` file you should see the command synopsis (*shown below*). This is the first of the two checks in the [bin/cast.js](bin/cast.js) file.
+4. Run `cast` in a new terminal. This is our new bash alias. If setup correctly in the `~/.bash_profile` file you should see the command synopsis (*shown below*). This is the first of the two checks in the [bin/cast.js](bin/cast.js) file.
 
 ```
 cast
@@ -26,14 +26,14 @@ cast
 
 ```
 
-10. Run `cast hello`.
+5. Run `cast hello`.
 
 ```
 cast hello
 //=> Missing script: /home/wurde/Code/scripts/commands/hello.js
 ```
 
-11. Write the `commands/hello.js` file. Copy and paste the following code:
+6. Write the `commands/hello.js` file. Copy and paste the following code:
 
 ```
 module.exports = (args) => {
@@ -41,7 +41,7 @@ module.exports = (args) => {
 }
 ```
 
-12. Run `cast hello` again. This time it'll execute our code.
+7. Run `cast hello` again. This time it'll execute our code.
 
 ```
 cast hello
@@ -53,14 +53,14 @@ cast hello
 //=> ]
 ```
 
-13. Add a `gc` alias to the `~/.bash_profile` file. You're not limited to creating a single alias. Sometimes you'll want a shorthand reference to save yourself some typing.
+8. Add a `gc` alias to the `~/.bash_profile` file. You're not limited to creating a single alias. Sometimes you'll want a shorthand reference to save yourself some typing.
 
 ```
 alias cast='node "/full/path/to/scripts/bin/cast.js"'
 alias gc='cast gitcommit'
 ```
 
-14. Open a new terminal and run `gc` inside your scripts project.
+9. Open a new terminal and run `gc` inside your scripts project.
 
 ```
 gc
