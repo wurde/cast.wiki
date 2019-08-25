@@ -23,7 +23,28 @@ Line 10: const path = require('path')
 
 These two lines import built-in Node modules ([fs](https://nodejs.org/api/fs.html) and [path](https://nodejs.org/api/path.html)). The `fs` module is used to check if a file exists. The `path` module is used to dynamically build a file path.
 
-It uses two built-in Node.js modules `fs` and `path`. It assigns the **command** constant to `process.argv[2]`, which is the third argument in the argument vector. Then it builds a path that should reference the relevant script file in the `commands/` directory. Notice that it appends the `.js` file extension to the **command** constant. It then does two checks; the first looks to see if you passed it a command argument and the second checks that the script file exists. It then requires the script and runs the script.
+```javascript
+Line 16: const command = process.argv[2]
+Line 17: const script_path = path.join(__dirname, '..', 'commands', command + '.js')
+```
+
+These two lines creates two constants. The first constant takes the third argument passed via the terminal. It says 2, but that's because Array indices start at 0. The second constant builds a path to the relevant file in the `commands/` directory. Notice it's appending a `.js` file extension (important for when you're adding your own files).
+
+```javascript
+Line 23: if (!command) {
+Line 24:   console.error('usage: cast <command> [<args>]\n')
+Line 25:   process.exit(1)
+Line 26: }
+```
+
+It then does two checks; the first looks to see if you passed it a command argument and the second checks that the script file exists. It then requires the script and runs the script.
+
+```javascript
+Line 32: if (!fs.existsSync(script_path)) {
+Line 33:   console.error(`Missing script: ${script_path}`)
+Line 34:   process.exit(1)
+Line 36: }
+```
 
 Here is the full contents of `bin/cast.js`:
 
