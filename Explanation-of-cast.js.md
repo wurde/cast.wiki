@@ -21,7 +21,7 @@ Line  9: const fs = require('fs')
 Line 10: const path = require('path')
 ```
 
-These two lines import built-in Node modules ([fs](https://nodejs.org/api/fs.html) and [path](https://nodejs.org/api/path.html)). The `fs` module is used to check if a file exists. The `path` module is used to dynamically build a file path.
+These two lines import built-in Node modules ([fs](https://nodejs.org/api/fs.html) and [path](https://nodejs.org/api/path.html)). The `fs` module is used to check if a file exists. The `path` module is used to build a file path.
 
 ```javascript
 Line 16: const command = process.argv[2]
