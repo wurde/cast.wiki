@@ -16,6 +16,13 @@ This line enables [strict mode](https://developer.mozilla.org/en-US/docs/Web/Jav
 2. Fixes mistakes that make it difficult for JavaScript engines to perform optimizations: strict mode code can sometimes be made to run faster than identical code that's not strict mode.
 3. Prohibits some syntax likely to be defined in future versions of ECMAScript.
 
+```javascript
+Line  9: const fs = require('fs')
+Line 10: const path = require('path')
+```
+
+These two lines import built-in Node modules ([fs](https://nodejs.org/api/fs.html) and [path](https://nodejs.org/api/path.html)). The `fs` module is used to check if a file exists. The `path` module is used to dynamically build a file path.
+
 It uses two built-in Node.js modules `fs` and `path`. It assigns the **command** constant to `process.argv[2]`, which is the third argument in the argument vector. Then it builds a path that should reference the relevant script file in the `commands/` directory. Notice that it appends the `.js` file extension to the **command** constant. It then does two checks; the first looks to see if you passed it a command argument and the second checks that the script file exists. It then requires the script and runs the script.
 
 Here is the full contents of `bin/cast.js`:
