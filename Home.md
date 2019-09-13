@@ -1,8 +1,10 @@
-## Scripts   Vision 2019
+## Scripts - Vision 2019
 
 Author: [Andy Bettisworth](https://twitter.com/AndyBettisworth) 
 
 Updated: 2019-09-11
+
+_*Developing and communicating a long-term vision both justifies the work and guides the work._
 
 ### Summary
 
